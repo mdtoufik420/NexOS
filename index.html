@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexOS — Modular Kernel & System Architecture</title>
+    <meta name="description" content="Explore the boot-to-execution lifecycle of NexOS through an interactive 13-stage system workflow graph, live shell emulator, and modular kernel architecture." />
+    <meta property="og:title" content="NexOS — Modular Kernel & System Architecture" />
+    <meta property="og:description" content="Explore the boot-to-execution lifecycle of NexOS through an interactive 13-stage system workflow graph, live shell emulator, and modular kernel architecture." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('nexos-theme');
+          var root = document.documentElement;
+          if (t === 'eink') {
+            root.setAttribute('data-theme', 'eink');
+            root.classList.add('theme-eink');
+            root.classList.remove('dark');
+          } else {
+            root.setAttribute('data-theme', 'obsidian');
+            root.classList.add('dark');
+            root.classList.remove('theme-eink');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#05070E] text-slate-100 antialiased transition-colors duration-200 selection:bg-cyan-500/25 selection:text-cyan-200 eink:bg-[#ECECE8] eink:text-[#141413] eink:selection:bg-[#141413] eink:selection:text-[#F6F6F2]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

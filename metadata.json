@@ -1,0 +1,6 @@
+{
+  "name": "NexOS",
+  "description": "Modular Kernel & System Architecture showcase featuring an interactive 13-stage OS workflow diagram, boot sequence simulator, and live NexOS shell.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
